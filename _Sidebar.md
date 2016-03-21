@@ -1,8 +1,11 @@
 General:
 * [Home](https://github.com/Funwayguy/BetterQuesting/wiki)
 * [Navigation]()
+* [Themes]()
 * [Commands]()
 * [Importing]()
+* [Localisation]()
+* [Resources]()
 
 Items & Blocks:
 * [Quick Start Guide]()
