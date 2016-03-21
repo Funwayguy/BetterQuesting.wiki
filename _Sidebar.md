@@ -23,5 +23,5 @@ Advanced Editing:
 * [Text Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Text-Editor)
 
 Links:
-* [Downloads]()
+* [Downloads](https://github.com/Funwayguy/BetterQuesting/wiki/Downloads)
 * [Forum Page](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2577119-better-questing-a-new-and-improved-questing-mod)
