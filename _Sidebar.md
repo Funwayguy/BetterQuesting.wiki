@@ -5,7 +5,7 @@ General:
 * [Parties]()
 * [Commands](https://github.com/Funwayguy/BetterQuesting/wiki/Commands)
 * [Importing]()
-* [Localisation]()
+* [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
 * [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources)
 
 Items & Blocks:
