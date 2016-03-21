@@ -3,7 +3,7 @@ General:
 * [Navigation](https://github.com/Funwayguy/BetterQuesting/wiki/Navigation)
 * [Themes]()
 * [Parties]()
-* [Commands]()
+* [Commands](https://github.com/Funwayguy/BetterQuesting/wiki/Commands)
 * [Importing]()
 * [Localisation]()
 * [Resources]()
