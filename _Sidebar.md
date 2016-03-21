@@ -6,7 +6,7 @@ General:
 * [Commands](https://github.com/Funwayguy/BetterQuesting/wiki/Commands)
 * [Importing]()
 * [Localisation]()
-* [Resources]()
+* [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources)
 
 Items & Blocks:
 * [Quick Start Guide]()
