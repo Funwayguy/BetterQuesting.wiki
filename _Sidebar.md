@@ -10,7 +10,7 @@ General:
 
 Items & Blocks:
 * [Quick Start Guide]()
-* [Submission Station]()
+* [Submission Station](https://github.com/Funwayguy/BetterQuesting/wiki/Object-Submission-Station)
 * [Extra Life]()
 * [Loot Chest]()
 
