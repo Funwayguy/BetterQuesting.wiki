@@ -20,7 +20,8 @@ Advanced Editing:
 * [Tasks & Rewards]()
 * [Items & Fluids](https://github.com/Funwayguy/BetterQuesting/wiki/Items-&-Fluids)
 * [Entities]()
+* [Text Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Text-Editor)
 
 Links:
 * [Downloads]()
-* [Forum Page]()
+* [Forum Page](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2577119-better-questing-a-new-and-improved-questing-mod)
