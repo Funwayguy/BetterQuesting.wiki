@@ -1,0 +1,3 @@
+![](https://farm2.staticflickr.com/1687/25328789294_89aa89cfb7_h.jpg)
+
+Beside some editable text fields, such as quest descriptions, you may see a button that looks like "Aa". Clicking this will bring up the large multi-line text editor where you will have access to all of Minecraft's special formatting options. This can also be used in other areas of raw quest data such as Item NBTs to make fancy lore on quest rewards.
