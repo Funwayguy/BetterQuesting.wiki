@@ -10,6 +10,13 @@ Items & Blocks:
 * [Extra Life]()
 * [Loot Chest]()
 
+Advanced Editing:
+* [Quest Lines]()
+* [Quest Instance]()
+* [Tasks & Rewards]()
+* [Items & Fluids]()
+* [Entities]()
+
 Links:
 * [Downloads]()
 * [Forum Page]()
