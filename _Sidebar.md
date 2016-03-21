@@ -18,7 +18,7 @@ Advanced Editing:
 * [Quest Lines]()
 * [Quest Instance]()
 * [Tasks & Rewards]()
-* [Items & Fluids]()
+* [Items & Fluids](https://github.com/Funwayguy/BetterQuesting/wiki/Items-&-Fluids)
 * [Entities]()
 
 Links:
