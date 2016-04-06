@@ -7,6 +7,7 @@ General:
 * [Importing](https://github.com/Funwayguy/BetterQuesting/wiki/Importing)
 * [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
 * [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources)
+* [FAQ](https://github.com/Funwayguy/BetterQuesting/wiki/FAQ)
 
 Items & Blocks:
 * Quick Start Guide
