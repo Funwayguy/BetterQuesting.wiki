@@ -18,8 +18,7 @@ Advanced Editing:
 * Quest Lines
 * Quest Instance
 * Tasks & Rewards
-* [Items & Fluids](https://github.com/Funwayguy/BetterQuesting/wiki/Items-&-Fluids)
-* Entities
+* [Items, Fluids & Entities](https://github.com/Funwayguy/BetterQuesting/wiki/Items-&-Fluids)
 * [Text Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Text-Editor)
 
 Links:
