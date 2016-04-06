@@ -1,3 +1,3 @@
-![](https://farm2.staticflickr.com/1476/25839125132_4de7788a45_b.jpg)
+![](https://farm2.staticflickr.com/1559/26240883546_494855d7c0_b.jpg)
 
-WORK IN PROGRESS...
+This screen will allow you to search and select any item/liquid from the registered list or from your current inventory. You can also change the amount and toggle ore dictionary subtypes.
