@@ -1,0 +1,3 @@
+![](https://farm2.staticflickr.com/1659/26242574386_41b81a7260_z.jpg)
+
+Loot Chests are mini hand held chests in Standard Expansion which will reward the player with random dungeon loot or a random reward from a custom listing. They vary in rarity from 0% to 100% with a 25% variance. This means that a chest of 100% rarity can give anything considered 75% rare and upwards whereas a 0% rarity chest cannot give more than a 25% rarity reward.
