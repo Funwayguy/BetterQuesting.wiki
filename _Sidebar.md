@@ -4,7 +4,7 @@ General:
 * Themes
 * Parties
 * [Commands](https://github.com/Funwayguy/BetterQuesting/wiki/Commands)
-* Importing
+* [Importing](https://github.com/Funwayguy/BetterQuesting/wiki/Importing)
 * [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
 * [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources)
 
