@@ -18,6 +18,7 @@ Advanced Editing:
 * Quest Lines
 * Quest Instance
 * Tasks & Rewards
+* [Raw Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Raw-NBT-&-JSON-Editor)
 * [Items, Fluids & Entities](https://github.com/Funwayguy/BetterQuesting/wiki/Items,-Fluids-&-Entities)
 * [Text Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Text-Editor)
 
