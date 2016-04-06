@@ -2,7 +2,7 @@ General:
 * [Home](https://github.com/Funwayguy/BetterQuesting/wiki)
 * [Navigation](https://github.com/Funwayguy/BetterQuesting/wiki/Navigation)
 * [Themes](https://github.com/Funwayguy/BetterQuesting/wiki/Themes)
-* Parties
+* [Parties](https://github.com/Funwayguy/BetterQuesting/wiki/Parties)
 * [Commands](https://github.com/Funwayguy/BetterQuesting/wiki/Commands)
 * [Importing](https://github.com/Funwayguy/BetterQuesting/wiki/Importing)
 * [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
