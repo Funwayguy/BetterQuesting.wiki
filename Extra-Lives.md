@@ -1,3 +1,3 @@
 ![](https://farm2.staticflickr.com/1515/26176018892_6839238239.jpg)
 
-Running low on lives? Then you'll want to look out for these items. These hearts come in 3 forms: Quarter, half and full. If you're pressed for storage space you can always break the hearts down into a smaller form for better stacking. Remember that when in a party with life sharing, your life will contribute to the party as a whole and not your individual lives should you leave or be kicked.
+Running low on lives? Then you'll want to look out for these items. These hearts come in 3 forms: Quarter, half and full. Right clicking with a full heart will award you one extra life. If you're pressed for storage space you can always break the hearts down into a smaller form for better stacking. Remember that when in a party with life sharing, your life will contribute to the party as a whole and not your individual lives should you leave or be kicked.
