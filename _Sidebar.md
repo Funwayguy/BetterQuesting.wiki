@@ -13,7 +13,7 @@ Items & Blocks:
 * Quick Start Guide
 * [Submission Station](https://github.com/Funwayguy/BetterQuesting/wiki/Object-Submission-Station)
 * [Extra Lives](https://github.com/Funwayguy/BetterQuesting/wiki/Extra-Lives)
-* Loot Chest
+* [Loot Chest](https://github.com/Funwayguy/BetterQuesting/wiki/Loot-Chests)
 
 Advanced Editing:
 * Quest Lines
