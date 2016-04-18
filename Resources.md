@@ -1,3 +1,5 @@
+![](https://farm2.staticflickr.com/1556/26472453886_3c1b19fb0d_b.jpg)
+
 If you want to customise the home screen, bundle themes or add localisation files to your packs then you can do so through:
 
 _"/config/betterquesting/resources/pack_name/"_
