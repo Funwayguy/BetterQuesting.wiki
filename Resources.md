@@ -1,5 +1,15 @@
 If you want to customise the home screen, bundle themes or add localisation files to your packs then you can do so through:
 
-"/config/betterquesting/resources/<pack_name>/"
+_"/config/betterquesting/resources/pack_name/"_
 
-Any folders here can be treated as unlisted resource packs containing everything required to personalise your pack. This can even include swapping out Minecraft assets such as textures, sounds and models just as normal resource packs do!
+Any folders here can be treated as unlisted resource packs containing everything required to personalise your pack. This can even include swapping out Minecraft assets such as textures, sounds and models just as normal resource packs do! (pack_name must be "minecraft" for vanilla or the mod's id)
+
+When using the resources for purposes such as the Better Questing title card, the syntax used to specify the directory will be something like so:
+
+Actual Location:
+
+_"/config/betterquesting/resources/mymodpack/textures/gui/title_card.png"_
+
+Resource Location:
+
+_"mymodpack:textures/gui/title_card.png"_
