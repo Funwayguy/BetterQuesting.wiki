@@ -16,7 +16,7 @@ Toggles quest editing mode on and off. When enabled, operators will be able to a
 
 Toggles on and off the use of hardcore lives. When all lives have been depleted, players will be banned from the server or have their world deleted as per standard vanilla hardcore.
 
-`/bq reset [all|<quest_id>] [username|uuid]`
+`/bq_admin reset [all|<quest_id>] [username|uuid]`
 
 Erases quest completion data for the given user. Handy to use before publishing packs.
 
