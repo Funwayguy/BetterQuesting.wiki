@@ -15,3 +15,5 @@ _"/config/betterquesting/resources/mymodpack/textures/gui/title_card.png"_
 Resource Location:
 
 _"mymodpack:textures/gui/title_card.png"_
+
+**WARNING:** Using capital letters in the directory path, especially in the domain name (folder name), will cause issues loading certain resources. This is enforced by vanilla Minecraft and can not easily be changed by Better Questing.
