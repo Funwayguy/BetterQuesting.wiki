@@ -4,4 +4,4 @@
 
 * [NPC Integration](http://minecraft.curseforge.com/projects/better-questing-npc-integration)
 
-* [RF Expansion](minecraft.curseforge.com/projects/better-questing-rf-expansion)
+* [RF Expansion](http://minecraft.curseforge.com/projects/better-questing-rf-expansion)
