@@ -8,7 +8,7 @@ General:
 For Players:
 * [Themes](https://github.com/Funwayguy/BetterQuesting/wiki/Themes)
 * [Parties](https://github.com/Funwayguy/BetterQuesting/wiki/Parties)
-* [Submission Station](https://github.com/Funwayguy/BetterQuesting/wiki/Object-Submission-Station)
+* [Object Submission Station](https://github.com/Funwayguy/BetterQuesting/wiki/Object-Submission-Station)
 * [Extra Lives](https://github.com/Funwayguy/BetterQuesting/wiki/Extra-Lives)
 * [Loot Chest](https://github.com/Funwayguy/BetterQuesting/wiki/Loot-Chests)
 
