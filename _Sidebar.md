@@ -1,6 +1,7 @@
 General:
 * [Home](https://github.com/Funwayguy/BetterQuesting/wiki)
 * [Navigation](https://github.com/Funwayguy/BetterQuesting/wiki/Navigation)
+* [Legend]
 * [Commands](https://github.com/Funwayguy/BetterQuesting/wiki/Commands)
 * [FAQ](https://github.com/Funwayguy/BetterQuesting/wiki/FAQ)
 
