@@ -10,7 +10,7 @@ General:
 * [FAQ](https://github.com/Funwayguy/BetterQuesting/wiki/FAQ)
 
 Items & Blocks:
-* Quick Start Guide
+* [Quick Start Guide](https://github.com/Funwayguy/BetterQuesting/wiki/Quick-Start-Guide)
 * [Submission Station](https://github.com/Funwayguy/BetterQuesting/wiki/Object-Submission-Station)
 * [Extra Lives](https://github.com/Funwayguy/BetterQuesting/wiki/Extra-Lives)
 * [Loot Chest](https://github.com/Funwayguy/BetterQuesting/wiki/Loot-Chests)
