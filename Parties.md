@@ -2,7 +2,7 @@ When you're playing with friends or organising a server clan and want to work to
 
 ![](https://jelaw21.github.io/better_questing_wiki/player_party.png)
 
-**You will want to enter the name of your party BEFORE you click CREATE PARTY** Once you've created or joined a party the screen will instead show the following:
+**You will want to enter the name of your party BEFORE you click CREATE PARTY.** Once you've created or joined a party the screen will instead show the following:
 
 ![](https://jelaw21.github.io/better_questing_wiki/player_party1.png)
 
