@@ -63,4 +63,47 @@ The child quest becomes **INACTIVE** if all its parent quests are completed.
 
 On the left, all the parent quests were completed and our piston quest became inactive. On the right, one of the parent quests is not completed so the piston quest is active. 
 
+_How is this useful? When would I use this?_
 
+Let's say that instead of a piston, you create a repeatable quest to kill 5 zombies and the reward is 10 iron ore. Then we make it have one parent, a diamond sword. Once the player has a diamond sword, the kill quest de-activates thus allowing some balance in the pack. 
+
+## OR
+The child quest becomes **ACTIVE** if ANY of the parent quests is completed.
+
+![](https://jelaw21.github.io/better_questing_wiki/player_or.png)
+
+On the left, none of the parent quest have been completed so the piston quest is inactive. Once ANY of the parent quests is completed, the piston quest becomes active. Keep in mind that any of the 4 parents quest can be completed to activate the piston quest. 
+
+## NOR
+The child quest becomes **INACTIVE** if ANY of the parent quests is completed. 
+
+![](https://jelaw21.github.io/better_questing_wiki/player_nor.png)
+
+Since none of the parent quest are completed, the piston quest is active. Once any of the parent quest are completed, the piston quest deactivates.
+
+## XOR
+This is called the exclusive OR. The child quest becomes **ACTIVE** if ONLY ONE of the parent quests is completed.
+
+![](https://jelaw21.github.io/better_questing_wiki/player_xor.png)
+
+You can see that when all parent quests are not completed, the piston quest is inactive, once **ONE** of the parent quests is completed, the piston quest becomes active. However, if more than one parent quest is completed, the piston quest becomes inactive again.
+
+## XNOR
+The child quest becomes **ACTIVE** if ALL BUT ONE of the parent quests is completed.  
+
+![](https://jelaw21.github.io/better_questing_wiki/player_xnor.png)
+
+You can see that in order for the piston quest to activate, all but one of its parent quests must be completed.
+
+## EXPERT TIP
+This logic also applies to TASK logic. Let's say for example, instead of making 4 quests to gather the materials to make a piston, you make one quest with multiple tasks, as show below. 
+
+![](https://jelaw21.github.io/better_questing_wiki/piston_perfection.gif)
+
+If you click on the quest to edit it then follow these clicks: 
+
+Advanced -> Properties:Object -> betterquesting:Object
+
+You should see the the image below. Indicated in the picture is where you can manually set how to control the task activation and visibility. I typically don't change the visibility, but the logic is helpful. Especially for those quests where you want them to complete 1 task but not all using **OR**. 
+
+![](https://jelaw21.github.io/better_questing_wiki/task_logic.png)  
