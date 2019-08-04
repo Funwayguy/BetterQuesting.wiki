@@ -16,6 +16,7 @@ For Developers:
 * Quest Lines
 * Quest Instance
 * Tasks & Rewards
+* [Visibility and Logic](https://github.com/Funwayguy/BetterQuesting/wiki/Visibility-and-Logic)
 * [Importing](https://github.com/Funwayguy/BetterQuesting/wiki/Importing)
 * [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
 * [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources)
