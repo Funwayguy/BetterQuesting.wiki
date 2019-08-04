@@ -29,4 +29,4 @@ Advanced Editing:
 
 Links:
 * [Downloads](https://github.com/Funwayguy/BetterQuesting/wiki/Downloads)
-* [Forum Page](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2577119-better-questing-a-new-and-improved-questing-mod)
+* [Discord](https://discordapp.com/invite/AevsYGa)
