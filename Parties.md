@@ -10,6 +10,6 @@ There are a few options on this page, some may only be available to the party ho
 
 In the event the host abandons the party, a host migration will occur where the player who's been a member the longest will be chosen as the new host.
 
-**Note:** Even if edit mode is enabled, server operators do not have the ability to tamper with questing parties. It is up to the party host and it's members to govern how the party should function. Operators however do have the power to manipulate party lives if the target user is part of one that is sharing.
+_**Note:** Even if edit mode is enabled, server operators do not have the ability to tamper with questing parties. It is up to the party host and it's members to govern how the party should function. Operators however do have the power to manipulate party lives if the target user is part of one that is sharing._
 
-**WARNING:** If you leave or are kicked from a party your hardcore lives will revert to the value before you joined. New parties will not inherit the host's personal lives unless they are lower than the default.
+**WARNING: If you leave or are kicked from a party your hardcore lives will revert to the value before you joined. New parties will not inherit the host's personal lives unless they are lower than the default.**
