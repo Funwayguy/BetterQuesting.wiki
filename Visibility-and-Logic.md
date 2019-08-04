@@ -11,7 +11,7 @@ There are 6 visibility rules: NORMAL, COMPLETED, CHAIN, ALWAYS, HIDDEN and UNLOC
 ## NORMAL - Default
 A normal quest, either a parent quest or a stand-alone quest, is always active and visible. If a child quest is set to normal, then when its parent is active it will be visible but inactive.
 
-Three NORMAL quests in EDIT MODE in a chain: 
+Three NORMAL quests in EDIT MODE, each one a child of the one before: 
 
 ![](https://jelaw21.github.io/better_questing_wiki/edit_normal.png)
 
