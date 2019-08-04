@@ -27,4 +27,15 @@ Once you open the quest book in editing mode, you will see a gear in the top lef
 _Rule #3: Always be aware of which tool you are using. You could accidentally delete a quest or add a bunch of new quests._
 ***
 * **Using the OPEN tool, click on NEW QUEST** - This opens the quest to see how it will look to the player. 
-* **CLICK ON EDIT** - This opens the editing options for each quest and where the REAL fun begins!!
+* **CLICK ON EDIT** - This opens the editing options for each quest and where the REAL fun begins!! Please see the other pages to view more detailed guides on how to set-up and format your quests. 
+
+***
+_Rule #4: Always test your quests by turning off edit-mode. Many features are disabled in edit mode, like auto-complete and auto-consume._
+***
+When you have finished writing your quests, and you've turned edit mode off and tested to make sure all the triggers work, you will want to save your quests and test them in a new world. Before leaving the current world, here is a set of commands I always run: 
+1. /bq_admin reset all <name>  - resets all the quests in the book. If any are completed, they will also be noted as completed in the default config.
+2. /bq_admin edit - removes edit mode
+3. /bq_admin default saves - saves the current quests to be loaded for every new world created.
+***
+_Rule #5: To access your quest across world saves, be sure to run the command /bq_admin default save. Keep in mind, it also saves the editing state of the book, so be sure edit mode is off._
+***
