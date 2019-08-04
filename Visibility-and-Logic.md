@@ -47,3 +47,20 @@ This quest is ONLY visible if its active, meaning its parent has been completed.
 ![](https://jelaw21.github.io/better_questing_wiki/player_unlock.png)
 
 # LOGIC
+Logic is used to determine whether a child quest is inactive or active based on the completion of its parents. There are 6 logic settings: AND, NAND, OR, NOR, XOR, and XNOR.
+
+## AND - Default
+The child quest becomes **ACTIVE** if all its parent quests are completed. The picture below shows a quest line to create a piston, which requires cobble, wood, iron and redstone. 
+
+![](https://jelaw21.github.io/better_questing_wiki/player_and.png)
+
+You can see that on the left, only two quests were completed and the piston quest was still inactive, while on the right all 4 quests were completed and the piston quest was activated. **Quests still have to respect their visibility rules.** So if the piston quest was set to **UNLOCKED**, all 4 parent quests must be completed before the piston quest is visible and active.
+
+## NAND
+The child quest becomes **INACTIVE** if all its parent quests are completed. 
+
+![](https://jelaw21.github.io/better_questing_wiki/player_nand.png)
+
+On the left, all the parent quests were completed and our piston quest became inactive. On the right, one of the parent quests is not completed so the piston quest is active. 
+
+
