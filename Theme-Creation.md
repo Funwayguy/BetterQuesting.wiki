@@ -1,7 +1,8 @@
 Better Questing allows modpack makers (as well as anyone else) to create custom themes for their packs.
 
 For a video tutorial, see here:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zYPzeqpPZaE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[![](https://img.youtube.com/vi/zYPzeqpPZaE/0.jpg)](https://www.youtube.com/watch?v=zYPzeqpPZaE)
 
 For a written tutorial, keep reading.
 
@@ -12,14 +13,14 @@ config\betterquesting\resources\(your pack's name, no spaces)\textures\gui
 You do not need to exactly follow that format, but this lets you differentiate if you plan on making a custom texture or image for anything else in the quest book.
 
 In the folder named after your pack, make a new .json file titled "bq_themes". To get started, lead the file with:
-[
+```[
   {
     "themeID": "packname:themename",
     "themeName": "Theme Name",
     "themeParent": "none",
- 
+ ```
 This tells the game what your theme name is as well as its ID so that it shows up in the quest book. After that, you will put the main portion of you file.
-"textures":
+```"textures":
     {
       "betterquesting:panel_main":
       {
@@ -142,7 +143,7 @@ This tells the game what your theme name is as well as its ID so that it shows u
         "bounds": [60, 40, 16, 16]
       }
     },
-
+```
 Each part changes a different feature of the quest book.
 panel_main: the background image of the quest book
 aux_frame: the background for the quests
@@ -167,7 +168,7 @@ The last portion of the textures is the slicing. If you selected a simple textur
 Let's say you wanted to use a Stone Bricks on the inside of the quest gui. The default texture is 16x16, so you will have that be the center. In addition, you want an 8 pixel border around the outside, some nice pillary lines and some shrunk Chiseled Stone Bricks on the corners. You draw everything out and have a 32x32 texture ready to go. The padding needs to be set to 8,8,8,8 to encompass the border, and then the Stone Bricks will loop on the inside. The 16 tall pillar will loop on itself, while the corner Chiseled Bricks stay put. This extends to fit the entire window. Lastly, the slice mode determines how the slicing works. Slicing of 0 will just make the image extend to fit the window, which defeats the purpose of making it loop, so it is only situationally useful. A slice mode of 1 will tile your assets to fit, so it is optimal for this design. A slice mode of 2 slices and stretches the edges and center, which also has its own uses. 
 
 The last part of the file determines the colors. These determine the text colors throughout the book, and are fairly self-explanatory. 
-"colors":
+```"colors":
     {
       "betterquesting:text_header":
       {
@@ -197,5 +198,5 @@ The last part of the file determines the colors. These determine the text colors
     }
   }
 ]
-
+```
 If you want to add more themes, simply put a comma after the last brace and push the bracket down to fit another in (not including the bracket at the top in the second theme either, obviously). 
