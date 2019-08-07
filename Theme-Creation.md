@@ -2,7 +2,7 @@ Better Questing allows modpack makers (as well as anyone else) to create custom 
 
 For a video tutorial, see here:
 
-[![](https://img.youtube.com/vi/zYPzeqpPZaE/0.jpg)](https://www.youtube.com/watch?v=zYPzeqpPZaE)
+[![](https://img.youtube.com/vi/zYPzeqpPZaE/2.jpg)](https://www.youtube.com/watch?v=zYPzeqpPZaE)
 
 For a written tutorial, keep reading.
 
