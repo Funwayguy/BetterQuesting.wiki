@@ -21,6 +21,7 @@ For Developers:
 * [Importing](https://github.com/Funwayguy/BetterQuesting/wiki/Importing)
 * [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
 * [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources)
+* [Custom Themes](https://github.com/Funwayguy/BetterQuesting/wiki/Theme-Creation)
 * [Raw Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Raw-NBT-&-JSON-Editor)
 * [Items, Fluids & Entities](https://github.com/Funwayguy/BetterQuesting/wiki/Items,-Fluids-&-Entities)
 * [Text Editor](https://github.com/Funwayguy/BetterQuesting/wiki/Text-Editor)
