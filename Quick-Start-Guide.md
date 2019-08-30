@@ -8,7 +8,9 @@ _Rule #1: Better Questing does not include pre-made quests, but gives modpack au
 First, its helpful to open a single-player creative world for purposes of editing and creating quests. Its also helpful to have JEI installed to load quest items into your inventory for use with quest rewards and item retrieval. Once you have created a world you will notice that Better Questing does not provide a quest book item. On default keybindings, you can hit the GRAVE key ` to open the book. You will also notice that its completely blank and you will be unable to edit it. 
 ***
 _Rule #2: To create content in the questing book, run /bq_admin edit to put the book in editing mode._
+
 ![](https://jelaw21.github.io/better_questing_wiki/edit_command.gif)
+
 ***
 Once you open the quest book in editing mode, you will see a gear in the top left corner. You can find out more details about those options in Advanced Editing. Let's get started writing a quest. 
 
