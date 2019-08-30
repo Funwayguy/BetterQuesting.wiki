@@ -9,7 +9,7 @@ First, its helpful to open a single-player creative world for purposes of editin
 ***
 _Rule #2: To create content in the questing book, run /bq_admin edit to put the book in editing mode._
 
-![](https://jelaw21.github.io/better_questing_wiki/edit_command.gif)
+![Gif ???](https://jelaw21.github.io/better_questing_wiki/edit_command.gif)
 
 ***
 Once you open the quest book in editing mode, you will see a gear in the top left corner. You can find out more details about those options in Advanced Editing. Let's get started writing a quest. 
