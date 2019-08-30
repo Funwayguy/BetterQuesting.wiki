@@ -21,7 +21,7 @@ Once you open the quest book in editing mode, you will see a gear in the top lef
 
 ![Gif ???](https://jelaw21.github.io/better_questing_wiki/starter_part1.gif)
 
-The rest of the options are covered in [Quest Lines](https://github.com/Funwayguy/BetterQuesting/wiki/Quest_Line).
+The rest of the options are covered in [Quest Lines](https://github.com/Funwayguy/BetterQuesting/wiki/Quest-Lines).
 
 ![](https://jelaw21.github.io/better_questing_wiki/chapter_options.PNG)
 1. ICON - Choose and icon to represent your chapter in the chapter list. This will be shown to the right of the chapter's name.
