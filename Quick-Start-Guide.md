@@ -9,7 +9,7 @@ First, its helpful to open a single-player creative world for purposes of editin
 ***
 _Rule #2: To create content in the questing book, run /bq_admin edit to put the book in editing mode._
 
-![Gif ???](https://jelaw21.github.io/better_questing_wiki/edit_command.gif)
+![Gif ???](https://github.com/jelaw21/better_questing_wiki/blob/master/edit_command.gif?raw=true)
 
 ***
 Once you open the quest book in editing mode, you will see a gear in the top left corner. You can find out more details about those options in Advanced Editing. Let's get started writing a quest. 
@@ -17,7 +17,11 @@ Once you open the quest book in editing mode, you will see a gear in the top lef
 * **Click on QUESTS** - this will show you the list of current quest lines. You must create a quest line before you can add quests. 
 * **Click on EDIT** - this will allow you to edit the quest lines. You will see an empty list of quest lines on the left and some editing options on the right. You will notice that many of the options are grayed out except one. The beautiful thing about this mod is there are multiple ways to create content. This quick start will focus on the more visual approach.
 * **Click on ADD NEW** - You will see a new quest line added to the list on the left. To the right of the questline's name, you will see a trash can, for deleting it, and an arrow for reorganizing your chapters. 
-* **Click on NEW QUESTLINE** - You will notice the editing options to the right are now available. Let's name this questline, "Getting Started" and give a brief description. The rest of the options are as follows:
+* **Click on NEW QUESTLINE** - You will notice the editing options to the right are now available. Let's name this questline, "Getting Started" and give a brief description. 
+
+![Gif ???](https://jelaw21.github.io/better_questing_wiki/starter_part1.gif)
+
+The rest of the options are as follows:
 
 ![](https://jelaw21.github.io/better_questing_wiki/chapter_options.PNG)
 1. ICON - Choose and icon to represent your chapter in the chapter list. This will be shown to the right of the chapter's name.
@@ -32,6 +36,7 @@ _Rule #3: Always be aware of which tool you are using. You could accidentally de
 * **Using the OPEN tool, click on NEW QUEST** - This opens the quest to see how it will look to the player. 
 * **CLICK ON EDIT** - This opens the editing options for each quest and where the REAL fun begins!! Please see the other pages to view more detailed guides on how to set-up and format your quests. 
 
+![Gif ???](https://jelaw21.github.io/better_questing_wiki/starter_part2.gif)
 ***
 _Rule #4: Always test your quests by turning off edit-mode. Many features are disabled in edit mode, like auto-complete and auto-consume._
 ***
