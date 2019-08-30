@@ -1,7 +1,7 @@
 # Getting Started
 ### Making your first QUEST!! 
 
-This wiki assumes that ONLY Better Questing and none of the expansions have been added. For more information, visit the expansion's pages.
+This wiki assumes that ONLY Better Questing and Standard Expansion have been added. For more information, visit the expansion's pages.
 ***
 _Rule #1: Better Questing does not include pre-made quests, but gives modpack authors tools to make their own quests. If you have a problem with quests in a modpack not working correctly, please contact the modpack author._
 ***
