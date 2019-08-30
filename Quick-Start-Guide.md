@@ -23,11 +23,6 @@ Once you open the quest book in editing mode, you will see a gear in the top lef
 
 The rest of the options are covered in [Quest Lines](https://github.com/Funwayguy/BetterQuesting/wiki/Quest-Lines).
 
-![](https://jelaw21.github.io/better_questing_wiki/chapter_options.PNG)
-1. ICON - Choose and icon to represent your chapter in the chapter list. This will be shown to the right of the chapter's name.
-2. SHOW:NORMAL - This is the TRIGGER (see below) which determines when the chapter will be available or visible.
-3. ADD/REMOVE QUESTS - This allows you to add or remove quests from the quest line from the quest database. 
-4. DESIGNER - This takes you to a visual interface where you can create quests and organize your quest line
 * **CLICK ON DESIGNER** - This will take you to a nice visual canvas to create your quests and organize your quest line. You will see a large workspace with 14 buttons on the right. Hovering over each option will give you a tool-tip of what each one does. 
 * **CLICK ON NEW QUEST** - Drop the quest anywhere on the quest line canvas. When the quest book is opened in non-edit mode, the canvas will center on the added quests. 
 ***
