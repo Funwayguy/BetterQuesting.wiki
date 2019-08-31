@@ -51,6 +51,6 @@ The following is the folder structure you want to create and the image below dem
 
 │   │                    └──+gui <- in this folder goes your image
 
-![](https://jelaw21.github.io/better_questing_wiki/quest_linesBQ.png)
+![](https://jelaw21.github.io/better_questing_wiki/quest_linesBG.png)
 
 The rest of the options on this page are the same as those on the "New Quest Line" page.
