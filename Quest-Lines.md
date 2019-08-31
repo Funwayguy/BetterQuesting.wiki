@@ -32,12 +32,25 @@ The top right button that looks like a calculator is the **Edit Raw** button whi
 * Click on **Edit Raw**
 * Click on **properties:Object...**
 * Click on **betterquesting:Object...** and you should see:
+
 ![](https://jelaw21.github.io/better_questing_wiki/quest_linesRaw.png)
 
-├───Better Questing Wiki
+The first step to getting a background image is to get the .png in the right place. Notice that MC only accepts .png. Visit [Resources](https://github.com/Funwayguy/BetterQuesting/wiki/Resources) for more information. There is more this little gem can do!! (say goodbye to Resource Loader). 
 
-│   ├───config
+The following is the folder structure you want to create and the image below demonstrates how to retrieve the image. The '+' next to a folder denotes that you will have to create this folder.
 
-│   │   └───betterquesting
+|───config
+
+│   │ └───betterquesting
 
 │   │       └───resources
+
+│   │            └──+bqwiki <-this can be anything you want, but should represent your pack
+
+│   │                └──+textures
+
+│   │                    └──+gui <- in this folder goes your image
+
+![](https://jelaw21.github.io/better_questing_wiki/quest_linesBQ.png)
+
+The rest of the options on this page are the same as those on the "New Quest Line" page.
