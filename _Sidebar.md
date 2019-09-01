@@ -15,8 +15,9 @@ For Players:
 For Developers:
 * [Quick Start Guide](https://github.com/Funwayguy/BetterQuesting/wiki/Quick-Start-Guide)
 * [Quest Lines](https://github.com/Funwayguy/BetterQuesting/wiki/Quest-Lines)
-* Quest Instance
-* Tasks & Rewards
+* [Quest Instance](https://github.com/Funwayguy/BetterQuesting/wiki/Quest-Instance)
+* Tasks
+* Rewards
 * [Visibility and Logic](https://github.com/Funwayguy/BetterQuesting/wiki/Visibility-and-Logic)
 * [Importing](https://github.com/Funwayguy/BetterQuesting/wiki/Importing)
 * [Localisation](https://github.com/Funwayguy/BetterQuesting/wiki/Localisation)
