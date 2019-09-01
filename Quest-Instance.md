@@ -75,6 +75,8 @@ If this is set to true, no pop-up notification or quest-complete animation will 
 ## lockedprogress
 If set to true, this quest's task can be completed regardless of the logic and visibility settings. 
 
+_**DEV NOTE:** Due to the processing power it takes to continually update quests for all players, it is advised to only use this when absolutely necessary._
+
 ## name
 This is the name you choose above.
 
