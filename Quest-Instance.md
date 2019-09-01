@@ -64,7 +64,7 @@ If this is enabled, this allows everyone one the server to fulfill the requireme
 _This has been removed in current beta builds_
  
 ## icon
-This is the same icon you choose as above.
+This is the same icon you chose as above.
 
 ## isMain
 This changes the quest border. See [Legend](https://github.com/Funwayguy/BetterQuesting/wiki/Quest-Book-Legend) for an example of what a main quest icon looks like. 
@@ -78,7 +78,7 @@ If set to true, this quest's task can be completed regardless of the logic and v
 _**DEV NOTE:** Due to the processing power it takes to continually update quests for all players, it is advised to only use this when absolutely necessary._
 
 ## name
-This is the name you choose above.
+This is the name you chose above.
 
 ## questlogic
 This is the quest logic you chose above. NOT to be confused with TASK logic.
