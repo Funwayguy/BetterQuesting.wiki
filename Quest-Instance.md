@@ -59,7 +59,10 @@ Once the tasks have been completed, setting this to true will automatically clai
 This is the same description of your quest as above. 
 
 ## globalshare
+If this is enabled, this allows everyone one the server to fulfill the requirements of the quest. For example, a quest to turn in 50,000 oak logs. Each person on the server could contribute their oak logs to it.
 
+_This has been removed in current beta builds_
+ 
 ## icon
 This is the same icon you choose as above.
 
@@ -70,6 +73,7 @@ This changes the quest border. See [Legend](https://github.com/Funwayguy/BetterQ
 If this is set to true, no pop-up notification or quest-complete animation will show when the quest is completed. This is great for TRIGGER quests, which are used to control when certain other quests are available. 
 
 ## lockedprogress
+If set to true, this quest's task can be completed regardless of the logic and visibility settings. 
 
 ## name
 This is the name you choose above.
@@ -78,6 +82,9 @@ This is the name you choose above.
 This is the quest logic you chose above. NOT to be confused with TASK logic.
 
 ## repeat_relative
+If set to true, the cooldown starts whenever the player has completed the quest
+
+If set to false, the cooldown is a server wide cooldown. Meaning, if set to a 5 minute cooldown, that quest will reset every 5 minutes, regardless of when a player completed, or not completed it. A common phrase for this type of cooldown is "Every Hour on the Hour".
 
 ## repeattime 
 _does not work in edit mode_
@@ -91,6 +98,7 @@ Else, you can set a time, in ticks, and the quest will reset once rewards are cl
 ![](https://jelaw21.github.io/better_questing_wiki/quest_reset.gif)
 
 ## simultaneous
+All tasks must be completed at the same time in order for the quest to complete. For example, if one task is to kill a zombie and the other task is a location task in a desert, one would have to kill a zombie in a desert to complete the quest. **BEWARE DEVS**: Certain things could cause these types of quest to never be complete, such as killing a zombie and a skeleton at the same time. 
 
 ## snd_complete
 You can choose which sound to play when a quest completes. You can use the built-in resources folder to add/distribute sounds with your modpack. Follow the directions on the [Resources page](https://github.com/Funwayguy/BetterQuesting/wiki/Resources) to get set-up. 
@@ -102,4 +110,10 @@ You can choose which sound to play when a quest updates, meaning one of the task
 This is my favorite option. If a quest has multiple tasks, you can set this value according [Logic](https://github.com/Funwayguy/BetterQuesting/wiki/Visibility-and-Logic) and the quest itself will complete when it has satisfied its logic. This is useful with an OR logic, as it allows the player to complete only 1 of the tasks to complete the quest. I used it to make the player craft OR kill, for those that enjoy one but not the other.
 
 ### OR TASK LOGIC DEMONSTRATION
+
 ![](https://jelaw21.github.io/better_questing_wiki/quest_taskOR.gif)
+
+# EXPERT TIP
+Getting to these advanced settings is a bit clicky, especially if you are just checking to see if you set a quest correctly. There's an easier way. If you allow tooltips (F3 + H), then you will see a lot more information when you hover over a quest, as the picture shows below. However, if not in edit mode, this information won't display. 
+
+![](https://jelaw21.github.io/better_questing_wiki/tooltips.png)
